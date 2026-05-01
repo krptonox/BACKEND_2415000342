@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: black;
+            color: white;
+        }
+
+        form {
+            border: 1px solid rgb(215, 212, 212);
+            padding: 20px;
+            margin: 20px;
+
+        }
+
+        .frm {
+            margin: 20%;
+            display: flex;
+            flex-direction: column;
+
+        }
+    </style>
+</head>
+
+<body>
+    <form action="login" method="POST">
+        <div class="frm">
+            <label>Name</label>
+            <input type="text" name="username">
+            <br>
+            <label>Role</label>
+            <input type="text" name="role">
+            <br>
+            <br>
+            <button type="submit">Login</button>
+        </div>
+    </form>
+</body>
+
+</html>

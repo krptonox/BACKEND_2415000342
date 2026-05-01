@@ -1,0 +1,24 @@
+Task 1 Student Exam Portal with Role Based Access
+Scenario
+You are building a Student Exam Portal where users can log in as student or admin. Students can view their dashboard and admins can access admin panel. Sessions and cookies should be used to maintain login state.
+Requirements
+Use Node.js with Express
+Use express session for session handling
+Use cookies to store last login role
+Routes to implement
+GET /
+Return a simple home message
+POST /login
+Accept username and role from request body
+Store username and role in session
+Store role in cookie
+GET /dashboard
+Allow access only if user is logged in
+Display message Welcome username you are logged in as role
+GET /admin
+Allow access only if role is admin
+If not admin return access denied message
+GET /logout
+Destroy session
+Clear cookies
+Return logout success message
